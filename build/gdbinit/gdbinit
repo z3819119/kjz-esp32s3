@@ -1,0 +1,2 @@
+source F:/kjz-esp32s3/build/gdbinit/symbols
+source F:/kjz-esp32s3/build/gdbinit/connect

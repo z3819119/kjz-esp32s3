@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+F:/kjz-esp32s3/build/CMakeFiles/bootloader
+F:/kjz-esp32s3/build/CMakeFiles/bootloader.rule
+F:/kjz-esp32s3/build/CMakeFiles/bootloader-complete.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+F:/kjz-esp32s3/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
